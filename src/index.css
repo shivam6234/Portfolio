@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; font-synthesis: none; --x: 50%; --y: 20%; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #14061f; color: #f4f5f7; font-family: "Outfit", sans-serif; }
+::selection { background: #ff3d9a; color: #14061f; }
+a { color: inherit; text-decoration: none; }
+.spot { background: radial-gradient(520px circle at var(--x) var(--y), rgba(255,61,154,.08), transparent 60%); }
+.grid-bg { background-image: linear-gradient(rgba(255,61,154,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,61,154,.08) 1px, transparent 1px); background-size: 48px 48px; mask-image: linear-gradient(to bottom, black, transparent 85%); }
+.card { border: 1px solid rgba(255,255,255,.09); background: linear-gradient(145deg, rgba(46,14,74,.72), rgba(22,7,38,.82)); }
+.kicker { color: #ff3d9a; font: 11px "Space Mono", monospace; letter-spacing: .2em; text-transform: uppercase; }
+.glow { text-shadow: 0 0 30px rgba(255,61,154,.3); }
+.marquee { animation: marq 32s linear infinite; }
+@keyframes marq { to { transform: translateX(-50%); } }
+.caret { animation: blink 1s steps(2) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .marquee, .caret { animation: none; } }
+.card { position: relative; }
+.card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s; background: radial-gradient(340px circle at var(--mx, 50%) var(--my, 50%), rgba(255,61,154,.11), transparent 60%); }
+.card:hover::after { opacity: 1; }
+.grad { background: linear-gradient(90deg, #ffa53c, #ff3d9a, #8b3dff, #2de2e6); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: gshift 6s linear infinite; }
+@keyframes gshift { to { background-position: 250% 0; } }
+@media (prefers-reduced-motion: reduce) { .grad { animation: none; } }
+.serif { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; font-size: 1.12em; letter-spacing: -.01em; }
+body { background: linear-gradient(180deg, #14061f 0%, #2a0b45 55%, #14061f 100%) fixed; }
+h1, h2 { font-family: "Unbounded", "Outfit", sans-serif !important; text-transform: uppercase; font-weight: 700 !important; letter-spacing: -.01em !important; line-height: 1.12 !important; }
+h1 { font-size: clamp(2.1rem, 5.6vw, 4.3rem) !important; }
+h2 { font-size: clamp(1.6rem, 3.6vw, 2.9rem) !important; }
+.sun { background: linear-gradient(180deg, #ffa53c 0%, #ff3d9a 55%, #8b3dff 100%); -webkit-mask-image: repeating-linear-gradient(to bottom, #000 0 16px, transparent 16px 21px); mask-image: repeating-linear-gradient(to bottom, #000 0 16px, transparent 16px 21px); filter: drop-shadow(0 0 60px rgba(255,61,154,.5)); }
+body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 45; opacity: .22; background: repeating-linear-gradient(to bottom, rgba(0,0,0,.35) 0 1px, transparent 1px 3px); }
+.card { transition: border-color .3s, transform .3s, box-shadow .3s; }
+.card:hover { border-color: rgba(255,61,154,.45); box-shadow: 0 0 40px rgba(255,61,154,.12); }
+@media (prefers-reduced-motion: reduce) { body::after { display: none; } }
