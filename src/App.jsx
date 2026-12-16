@@ -2,8 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useInView, useScroll, useSpring } from "framer-motion";
 import { ArrowUpRight, Download, Mail, Phone, Linkedin, MapPin, Menu, X, Terminal, Gauge, Users, Layers, Briefcase, GraduationCap, Award, FlaskConical, Code2 } from "lucide-react";
 
-const EMAIL = "shivamsharma300702@gmail.com", PHONE = "+91 82889 54760", LINKEDIN = "https://linkedin.com/in/shivam-sharma3007";
-
+const EMAIL = "shivamsharma300702@gmail.com", GMAIL = "https://mail.google.com/mail/?view=cm&fs=1&to=shivamsharma300702@gmail.com", PHONE = "+91 82889 54760", LINKEDIN = "https://linkedin.com/in/shivam-sharma3007";
 const stats = [
   { v: "3.5+", l: "Years of frontend experience", i: Code2 },
   { v: "30%", l: "Faster load via code splitting & lazy loading", i: Gauge },
@@ -123,8 +122,7 @@ export default function App() {
             <p className="mt-7 max-w-xl text-base leading-8 text-slate-400 md:text-lg">3.5+ years crafting React.js applications for enterprise portals — project tracking, billing, document workflows and civil engineering automation. I also mentor a small team and talk to clients directly.</p>
             <div className="mt-9 flex flex-wrap gap-4">
               <a href="#work" className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-amber to-neon px-6 py-3.5 text-sm font-bold text-ink transition hover:shadow-glow">See my work <ArrowUpRight size={17} /></a>
-              <a href={`mailto:${EMAIL}`} className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3.5 text-sm transition hover:border-neon/50 hover:text-neon"><Mail size={16} /> Say hello</a>
-            </div>
+              <a href={GMAIL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3.5 text-sm transition hover:border-neon/50 hover:text-neon"><Mail size={16} /> Say hello</a>            </div>
             <p className="mt-10 flex items-center gap-2 font-mono text-xs text-slate-500"><MapPin size={14} className="text-neon" /> Gurugram, Haryana, India</p>
           </motion.div>
 
@@ -225,8 +223,7 @@ export default function App() {
             <h2 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl">Let's build something <span className="glow text-neon">meaningful.</span></h2>
             <p className="mt-6 max-w-xl leading-8 text-slate-400">Open to senior frontend roles and product teams where thoughtful engineering matters. Drop a message — I reply fast.</p>
             <div className="mt-9 flex flex-wrap gap-4">
-              <a href={`mailto:${EMAIL}`} className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-amber to-neon px-6 py-4 text-sm font-bold text-ink transition hover:shadow-glow"><Mail size={17} /> {EMAIL}</a>
-              <a href="/resume.pdf" download className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-4 text-sm transition hover:border-neon/50 hover:text-neon"><Download size={17} /> Download CV</a>
+              <a href={GMAIL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-amber to-neon px-6 py-4 text-sm font-bold text-ink transition hover:shadow-glow"><Mail size={17} /> {EMAIL}</a>              <a href="/resume.pdf" download className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-4 text-sm transition hover:border-neon/50 hover:text-neon"><Download size={17} /> Download CV</a>
             </div>
             <div className="mt-8 flex flex-wrap gap-6 text-sm text-slate-400">
               <a className="inline-flex items-center gap-2 transition hover:text-neon" href={LINKEDIN} target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn <ArrowUpRight size={13} /></a>
